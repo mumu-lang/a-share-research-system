@@ -1,0 +1,3 @@
+code,event_date,event_type,title,sentiment,strength,source,url,raw_text
+688676,2026-05-15,重大合同,公司发布重大合同/订单进展公告,75,80,manual,,样本事件
+300054,2026-05-15,业绩预增,公司发布业绩增长相关公告,70,75,manual,,样本事件

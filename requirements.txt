@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+python-dotenv>=1.0
+pytest>=8.0
+# Live data sources. Install only when you need online fetching.
+akshare>=1.15.0
+tushare>=1.4.0

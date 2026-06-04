@@ -1,0 +1,22 @@
+{
+  "project_name": "A-share prediction stock selection model",
+  "version": "V1.0_20260603",
+  "goal": "Build a static A-share stock selection model with rule factors, historical prediction training, ranking, and rolling backtests.",
+  "codex_entry": "CODEX_MASTER_PROMPT.md",
+  "local_test_commands": [
+    "pip install -r requirements.txt",
+    "python scripts/run_all_local.py",
+    "python -m pytest -q",
+    "python scripts/local_server.py --open"
+  ],
+  "core_outputs": [
+    "Start_macOS.command",
+    "data/latest_data_pack.json",
+    "data/latest_data_pack.js",
+    "data/history/YYYY-MM-DD.json",
+    "data/latest_data_pack.json:prediction_model",
+    "data/latest_data_pack.json:prediction_backtests",
+    "index.html",
+    "/api/export/predictions.csv"
+  ]
+}

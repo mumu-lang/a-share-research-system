@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A股预测选股模型 H5</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>A股预测选股模型</h1>
+      <p>规则因子 · 历史训练 · 预测排序 · 月度回测</p>
+    </div>
+    <div class="actions">
+      <button id="btn-load">读取数据包</button>
+      <label class="file-btn">上传 JSON<input id="file-json" type="file" accept=".json" hidden /></label>
+      <button id="btn-export-csv">导出预测CSV</button>
+      <button id="btn-export-json">导出数据包</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="cards" id="kpis"></section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>预测排序</h2>
+        <input id="search" placeholder="搜索代码/名称/行业/动作" />
+      </div>
+      <div class="table-wrap"><table id="score-table"></table></div>
+    </section>
+
+    <section class="grid2">
+      <div class="panel">
+        <h2>Top 预测分</h2>
+        <canvas id="bar-chart" height="240"></canvas>
+      </div>
+      <div class="panel">
+        <h2>单股诊断</h2>
+        <select id="stock-select"></select>
+        <div id="diagnosis"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>训练与验证摘要</h2>
+      <div id="model-report"></div>
+    </section>
+
+    <section class="panel">
+      <h2>月度滚动回测</h2>
+      <div id="backtest"></div>
+      <canvas id="equity-chart" height="220"></canvas>
+    </section>
+
+    <section class="panel">
+      <h2>模型审计与数据质量</h2>
+      <div id="audit"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>本系统用于投研分析与模型复盘，不构成投资建议。请结合实时公告、财报、行情和自身风险承受能力独立判断。</p>
+  </footer>
+  <script src="data/latest_data_pack.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
